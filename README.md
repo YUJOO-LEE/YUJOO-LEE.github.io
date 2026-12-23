@@ -1,3 +1,1 @@
-# YUJOOLOG
-
-https://leeyujoo.com
+# [leeyujoo.com](https://leeyujoo.com)
